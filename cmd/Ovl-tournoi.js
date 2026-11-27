@@ -1,0 +1,194 @@
+const { ovlcmd } = require("../lib/ovlcmd");
+const coupe = require("../lib/tournoi");
+
+const CLASSE = "OVL-GAMES";
+
+const tag = (j) => "@" + String(j).split("@")[0].split(":")[0];
+const dire = (ovl, jid, texte, mentions = []) => ovl.sendMessage(jid, { text: texte, mentions });
+
+async function cibleDe(ovl, jid, ctx) {
+  if (ctx.auteur_Msg_Repondu) return ctx.auteur_Msg_Repondu;
+  const m = ctx.quote && ctx.quote.mentionedJid && ctx.quote.mentionedJid[0];
+  if (m) { try { return await ctx.getJid(m, jid, ovl); } catch { return m; } }
+  const d = String((ctx.arg || [])[0] || "").replace(/\D/g, "");
+  return d.length >= 7 ? d + "@s.whatsapp.net" : null;
+}
+
+// Vérifie : groupe + admin (admin du groupe, owner ou sudo)
+function controle(ctx, adminRequis) {
+  if (!ctx.verif_Groupe) { ctx.repondre("⚠️ Cette commande s'utilise dans un groupe."); return false; }
+  if (adminRequis && !ctx.verif_Admin) { ctx.repondre("⛔ Réservé aux administrateurs du groupe."); return false; }
+  return true;
+}
+
+ovlcmd(
+  {
+    nom_cmd: "tournoi",
+    classe: CLASSE,
+    react: "🏆",
+    desc: "Créer un tournoi multijoueurs (élimination, poules, ligue, manches)",
+  },
+  async (jid, ovl, ctx) => {
+    const { arg, repondre, prefixe, nom_Groupe, auteur_Message } = ctx;
+    if (!controle(ctx, true)) return;
+    if ((arg[0] || "").toLowerCase() === "aide") {
+      return repondre(
+        `🏆 *TOURNOI — AIDE*\n\n*${prefixe}tournoi [format] [joueurs] [durée] [questions]*\nEx : *${prefixe}tournoi elimination 16 20*\n\n` +
+        `Formats : *elimination*, *poules*, *ligue* (tous contre tous), *manches* (manches successives)\n\n` +
+        `*${prefixe}rejoindre* · *${prefixe}participants* · *${prefixe}tournoi_info*\n*${prefixe}lancer* · *${prefixe}annuler_tournoi*\n` +
+        `*${prefixe}tournoi_param* max|duree|format|questions <valeur>\n*${prefixe}tournoi_inscriptions* ouvrir|fermer\n` +
+        `*${prefixe}tournoi_exclure* @joueur · *${prefixe}tournoi_pause* · *${prefixe}tournoi_reprendre*\n` +
+        `*${prefixe}tournoi_profil* · *${prefixe}tournoi_top* · *${prefixe}bataille* (thème secret)`
+      );
+    }
+    let format = null;
+    const nombres = [];
+    for (const a of arg) {
+      const f = coupe.trouverFormat(a);
+      if (f) format = f;
+      else if (/^\d+$/.test(a)) nombres.push(a);
+    }
+    const r = coupe.creer(ovl, {
+      groupe: jid, nomGroupe: nom_Groupe, createur: auteur_Message, type: "tournoi", format: format || "elimination",
+      max: nombres[0], duree: nombres[1], questions: nombres[2], prefixe,
+    });
+    await dire(ovl, jid, r.msg);
+  }
+);
+
+ovlcmd(
+  {
+    nom_cmd: "bataille",
+    classe: CLASSE,
+    react: "🌪️",
+    desc: "Bataille générale : thème secret commun, propositions dans le groupe, classement",
+  },
+  async (jid, ovl, ctx) => {
+    const { arg, prefixe, nom_Groupe, auteur_Message } = ctx;
+    if (!controle(ctx, true)) return;
+    const nombres = arg.filter((a) => /^\d+$/.test(a));
+    const r = coupe.creer(ovl, {
+      groupe: jid, nomGroupe: nom_Groupe, createur: auteur_Message, type: "bataille",
+      max: nombres[0], duree: nombres[1], prefixe,
+    });
+    await dire(ovl, jid, r.msg);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "rejoindre", classe: CLASSE, react: "✋", desc: "Participer au tournoi ou à la bataille en cours" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, false)) return;
+    const msg = coupe.rejoindre(coupe.getEvent(jid), ctx.auteur_Message, ctx.nom_Auteur_Message);
+    await dire(ovl, jid, msg, [ctx.auteur_Message]);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "participants", classe: CLASSE, react: "📋", desc: "Afficher les joueurs inscrits" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, false)) return;
+    const ev = coupe.getEvent(jid);
+    await dire(ovl, jid, coupe.texteParticipants(ev), ev ? [...ev.joueurs.keys()] : []);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "lancer", classe: CLASSE, react: "🚀", desc: "Démarrer la compétition (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    const r = coupe.lancer(coupe.getEvent(jid));
+    await dire(ovl, jid, r.msg);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "annuler_tournoi", classe: CLASSE, react: "🛑", desc: "Annuler la compétition en cours (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    await dire(ovl, jid, coupe.annuler(coupe.getEvent(jid)));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_info", classe: CLASSE, react: "ℹ️", desc: "Informations sur le tournoi en cours" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, false)) return;
+    await dire(ovl, jid, coupe.texteInfo(coupe.getEvent(jid)));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_param", classe: CLASSE, react: "⚙️", desc: "Régler le tournoi : max, duree, format, questions (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    if (!ctx.arg[0]) return ctx.repondre(`⚙️ Usage : *${ctx.prefixe}tournoi_param* max|duree|format|questions <valeur>\nEx : *${ctx.prefixe}tournoi_param max 30*`);
+    await dire(ovl, jid, coupe.configurer(coupe.getEvent(jid), ctx.arg[0], ctx.arg[1]));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_inscriptions", classe: CLASSE, react: "🔒", desc: "Ouvrir ou fermer les inscriptions (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    const a = String(ctx.arg[0] || "").toLowerCase();
+    if (!["ouvrir", "fermer", "open", "close"].includes(a)) return ctx.repondre(`Usage : *${ctx.prefixe}tournoi_inscriptions* ouvrir|fermer`);
+    await dire(ovl, jid, coupe.inscriptions(coupe.getEvent(jid), a === "ouvrir" || a === "open"));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_exclure", classe: CLASSE, react: "🚫", desc: "Exclure un participant (admin) — mention, réponse ou numéro" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    const cible = await cibleDe(ovl, jid, ctx);
+    if (!cible) return ctx.repondre(`Usage : *${ctx.prefixe}tournoi_exclure* @joueur (ou répondre à son message)`);
+    await dire(ovl, jid, coupe.exclure(coupe.getEvent(jid), cible), [cible]);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_pause", classe: CLASSE, react: "⏸️", desc: "Mettre le tournoi en pause (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    await dire(ovl, jid, coupe.mettreEnPause(coupe.getEvent(jid)));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_reprendre", classe: CLASSE, react: "▶️", desc: "Reprendre le tournoi (admin)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, true)) return;
+    await dire(ovl, jid, coupe.reprendre(coupe.getEvent(jid)));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_profil", classe: CLASSE, react: "📇", desc: "Voir votre profil de compétition (ou celui d'un joueur mentionné)" },
+  async (jid, ovl, ctx) => {
+    const cible = (ctx.verif_Groupe && (await cibleDe(ovl, jid, ctx))) || ctx.auteur_Message;
+    await dire(ovl, jid, await coupe.texteProfil(cible), [cible]);
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "tournoi_top", classe: CLASSE, react: "🏅", desc: "Classement général des compétiteurs" },
+  async (jid, ovl) => {
+    await dire(ovl, jid, await coupe.texteTop());
+  }
+);
+
+// Écoute des messages du groupe : réponses des joueurs (tournoi) et propositions (bataille).
+// Enregistré une seule fois : le chargeur du bot ré-exécute les fichiers de cmd/ à chaque reconnexion.
+if (!global.__OVL_COUPE_ECOUTE) {
+  global.__OVL_COUPE_ECOUTE = true;
+  ovlcmd(
+    { nom_cmd: "tournoi_ecoute", classe: CLASSE, isfunc: true },
+    async (jid, ovl, ctx) => {
+      if (!ctx.verif_Groupe) return;
+      const ms = ctx.ms || {};
+      const key = ms.key || {};
+      await coupe.onGroupe(ovl, { groupe: jid, auteur: ctx.auteur_Message, texte: ctx.texte, idMsg: key.id, deMoi: !!key.fromMe, cle: key });
+    }
+  );
+}
