@@ -1,5 +1,6 @@
 const { ovlcmd } = require("../lib/ovlcmd");
 const coupe = require("../lib/tournoi");
+const { set_cmd, get_cmd } = require("../DataBase/public_private_cmd");
 
 const CLASSE = "OVL-GAMES";
 
@@ -177,6 +178,37 @@ ovlcmd(
     await dire(ovl, jid, await coupe.texteTop());
   }
 );
+
+// ───────────────────────────────────────────────────────────────────────────
+// Accès des membres : quand le bot est en mode privé, seules les commandes déclarées « publiques »
+// (même mécanisme que la commande Owner `setpublic_cmd`) sont utilisables par les membres du groupe.
+// Les commandes du jeu vérifient elles-mêmes les droits admin (verif_Admin), elles sont donc sûres.
+// L'enregistrement se fait UNE seule fois ; ensuite le propriétaire garde la main (`delpublic_cmd`,
+// `setprivate_cmd`) et ses choix ne sont jamais écrasés.
+// ───────────────────────────────────────────────────────────────────────────
+const COMMANDES_DU_JEU = [
+  "tournoi", "bataille", "rejoindre", "participants", "lancer", "annuler_tournoi", "tournoi_info",
+  "tournoi_param", "tournoi_inscriptions", "tournoi_exclure", "tournoi_pause", "tournoi_reprendre",
+  "tournoi_profil", "tournoi_top",
+];
+async function ouvrirAuxMembres() {
+  if (await get_cmd("coupe_ovl_init", "init")) return;
+  for (const nom of COMMANDES_DU_JEU) {
+    if ((await get_cmd(nom, "public")) || (await get_cmd(nom, "private"))) continue;
+    await set_cmd(nom, "public");
+  }
+  await set_cmd("coupe_ovl_init", "init");
+}
+if (!global.__OVL_COUPE_PUBLIC) {
+  global.__OVL_COUPE_PUBLIC = true;
+  (async () => {
+    for (let essai = 0; essai < 5; essai++) {
+      await new Promise((r) => setTimeout(r, coupe.CONFIG.delaiInitMs || 6000));
+      try { await ouvrirAuxMembres(); return; }
+      catch (e) { console.error("[coupe] ouverture aux membres :", e.message); }
+    }
+  })();
+}
 
 // Écoute des messages du groupe : réponses des joueurs (tournoi) et propositions (bataille).
 // Enregistré une seule fois : le chargeur du bot ré-exécute les fichiers de cmd/ à chaque reconnexion.
