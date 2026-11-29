@@ -1,0 +1,1308 @@
+[
+ {
+  "id": "nature",
+  "nom": "Éléments & Nature",
+  "emoji": "🌍",
+  "base": [
+   "Feu",
+   "Eau",
+   "Terre",
+   "Air"
+  ],
+  "elements": {
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Terre": "🌍",
+   "Air": "💨",
+   "Vapeur": "♨️",
+   "Boue": "🟫",
+   "Lave": "🌋",
+   "Fumée": "🚬",
+   "Nuage": "☁️",
+   "Sable": "🏜️",
+   "Lac": "🏞️",
+   "Montagne": "⛰️",
+   "Étoile": "⭐",
+   "Vent": "🌬️",
+   "Pluie": "🌧️",
+   "Foudre": "⚡",
+   "Plante": "🌱",
+   "Arbre": "🌳",
+   "Charbon": "⚫",
+   "Pierre": "🪨",
+   "Métal": "⚙️",
+   "Brique": "🧱",
+   "Marais": "🐸",
+   "Océan": "🌊",
+   "Tempête": "🌀",
+   "Verre": "🪟",
+   "Soleil": "☀️",
+   "Arc-en-ciel": "🌈",
+   "Neige": "❄️",
+   "Glace": "🧊",
+   "Vie": "🧬",
+   "Poisson": "🐟",
+   "Oiseau": "🐦",
+   "Animal": "🐾",
+   "Humain": "🧑"
+  },
+  "recettes": [
+   [
+    "Eau",
+    "Feu",
+    "Vapeur"
+   ],
+   [
+    "Eau",
+    "Terre",
+    "Boue"
+   ],
+   [
+    "Feu",
+    "Terre",
+    "Lave"
+   ],
+   [
+    "Air",
+    "Feu",
+    "Fumée"
+   ],
+   [
+    "Air",
+    "Eau",
+    "Nuage"
+   ],
+   [
+    "Air",
+    "Terre",
+    "Sable"
+   ],
+   [
+    "Eau",
+    "Eau",
+    "Lac"
+   ],
+   [
+    "Terre",
+    "Terre",
+    "Montagne"
+   ],
+   [
+    "Feu",
+    "Feu",
+    "Étoile"
+   ],
+   [
+    "Air",
+    "Air",
+    "Vent"
+   ],
+   [
+    "Eau",
+    "Nuage",
+    "Pluie"
+   ],
+   [
+    "Feu",
+    "Nuage",
+    "Foudre"
+   ],
+   [
+    "Pluie",
+    "Terre",
+    "Plante"
+   ],
+   [
+    "Plante",
+    "Plante",
+    "Arbre"
+   ],
+   [
+    "Arbre",
+    "Feu",
+    "Charbon"
+   ],
+   [
+    "Eau",
+    "Lave",
+    "Pierre"
+   ],
+   [
+    "Lave",
+    "Pierre",
+    "Métal"
+   ],
+   [
+    "Boue",
+    "Feu",
+    "Brique"
+   ],
+   [
+    "Boue",
+    "Plante",
+    "Marais"
+   ],
+   [
+    "Lac",
+    "Lac",
+    "Océan"
+   ],
+   [
+    "Océan",
+    "Vent",
+    "Tempête"
+   ],
+   [
+    "Feu",
+    "Sable",
+    "Verre"
+   ],
+   [
+    "Étoile",
+    "Feu",
+    "Soleil"
+   ],
+   [
+    "Pluie",
+    "Soleil",
+    "Arc-en-ciel"
+   ],
+   [
+    "Montagne",
+    "Nuage",
+    "Neige"
+   ],
+   [
+    "Neige",
+    "Neige",
+    "Glace"
+   ],
+   [
+    "Foudre",
+    "Marais",
+    "Vie"
+   ],
+   [
+    "Océan",
+    "Vie",
+    "Poisson"
+   ],
+   [
+    "Air",
+    "Vie",
+    "Oiseau"
+   ],
+   [
+    "Terre",
+    "Vie",
+    "Animal"
+   ],
+   [
+    "Animal",
+    "Feu",
+    "Humain"
+   ]
+  ]
+ },
+ {
+  "id": "cuisine",
+  "nom": "Cuisine",
+  "emoji": "🍳",
+  "base": [
+   "Farine",
+   "Eau",
+   "Oeuf",
+   "Lait",
+   "Sucre",
+   "Feu"
+  ],
+  "elements": {
+   "Farine": "🌾",
+   "Eau": "💧",
+   "Oeuf": "🥚",
+   "Lait": "🥛",
+   "Sucre": "🍬",
+   "Feu": "🔥",
+   "Pâte": "🥣",
+   "Pain": "🍞",
+   "Oeuf au plat": "🍳",
+   "Pâte à crêpes": "🥄",
+   "Crêpe": "🥞",
+   "Crème": "🍶",
+   "Chantilly": "🍦",
+   "Pâte sucrée": "🥧",
+   "Biscuit": "🍪",
+   "Pâte à gâteau": "🧁",
+   "Gâteau": "🎂",
+   "Charlotte": "🍰",
+   "Toast": "🥪",
+   "Lait chaud": "☕",
+   "Caramel": "🍯",
+   "Sirop": "🧃",
+   "Pâte feuilletée": "🥟",
+   "Croissant": "🥐",
+   "Appareil à flan": "🍥",
+   "Flan": "🍮",
+   "Crêpe chantilly": "🥞",
+   "Entremets": "🍨"
+  },
+  "recettes": [
+   [
+    "Eau",
+    "Farine",
+    "Pâte"
+   ],
+   [
+    "Feu",
+    "Pâte",
+    "Pain"
+   ],
+   [
+    "Feu",
+    "Oeuf",
+    "Oeuf au plat"
+   ],
+   [
+    "Lait",
+    "Pâte",
+    "Pâte à crêpes"
+   ],
+   [
+    "Feu",
+    "Pâte à crêpes",
+    "Crêpe"
+   ],
+   [
+    "Lait",
+    "Lait",
+    "Crème"
+   ],
+   [
+    "Crème",
+    "Sucre",
+    "Chantilly"
+   ],
+   [
+    "Pâte",
+    "Sucre",
+    "Pâte sucrée"
+   ],
+   [
+    "Feu",
+    "Pâte sucrée",
+    "Biscuit"
+   ],
+   [
+    "Oeuf",
+    "Pâte sucrée",
+    "Pâte à gâteau"
+   ],
+   [
+    "Feu",
+    "Pâte à gâteau",
+    "Gâteau"
+   ],
+   [
+    "Chantilly",
+    "Gâteau",
+    "Charlotte"
+   ],
+   [
+    "Feu",
+    "Pain",
+    "Toast"
+   ],
+   [
+    "Feu",
+    "Lait",
+    "Lait chaud"
+   ],
+   [
+    "Feu",
+    "Sucre",
+    "Caramel"
+   ],
+   [
+    "Eau",
+    "Sucre",
+    "Sirop"
+   ],
+   [
+    "Crème",
+    "Pâte",
+    "Pâte feuilletée"
+   ],
+   [
+    "Feu",
+    "Pâte feuilletée",
+    "Croissant"
+   ],
+   [
+    "Lait",
+    "Oeuf",
+    "Appareil à flan"
+   ],
+   [
+    "Appareil à flan",
+    "Caramel",
+    "Flan"
+   ],
+   [
+    "Chantilly",
+    "Crêpe",
+    "Crêpe chantilly"
+   ],
+   [
+    "Biscuit",
+    "Crème",
+    "Entremets"
+   ]
+  ]
+ },
+ {
+  "id": "forge",
+  "nom": "Forge & Royaume",
+  "emoji": "⚒️",
+  "base": [
+   "Minerai",
+   "Feu",
+   "Bois",
+   "Eau",
+   "Pierre"
+  ],
+  "elements": {
+   "Minerai": "⛏️",
+   "Feu": "🔥",
+   "Bois": "🪵",
+   "Eau": "💧",
+   "Pierre": "🪨",
+   "Fer": "🔩",
+   "Acier": "⚙️",
+   "Lame": "🗡️",
+   "Épée": "⚔️",
+   "Hache": "🪓",
+   "Marteau": "🔨",
+   "Planche": "🪧",
+   "Clou": "📌",
+   "Coffre": "🧰",
+   "Bouclier": "🛡️",
+   "Flèche": "🏹",
+   "Arc": "🎯",
+   "Mur": "🧱",
+   "Maison": "🏠",
+   "Château": "🏰",
+   "Armure": "🪖",
+   "Chevalier": "🤺",
+   "Roi": "👑",
+   "Puits": "🪣",
+   "Torche": "🕯️",
+   "Or": "🪙",
+   "Anneau": "💍"
+  },
+  "recettes": [
+   [
+    "Feu",
+    "Minerai",
+    "Fer"
+   ],
+   [
+    "Fer",
+    "Feu",
+    "Acier"
+   ],
+   [
+    "Acier",
+    "Eau",
+    "Lame"
+   ],
+   [
+    "Bois",
+    "Lame",
+    "Épée"
+   ],
+   [
+    "Bois",
+    "Fer",
+    "Hache"
+   ],
+   [
+    "Fer",
+    "Pierre",
+    "Marteau"
+   ],
+   [
+    "Bois",
+    "Bois",
+    "Planche"
+   ],
+   [
+    "Fer",
+    "Fer",
+    "Clou"
+   ],
+   [
+    "Clou",
+    "Planche",
+    "Coffre"
+   ],
+   [
+    "Acier",
+    "Planche",
+    "Bouclier"
+   ],
+   [
+    "Bois",
+    "Pierre",
+    "Flèche"
+   ],
+   [
+    "Bois",
+    "Flèche",
+    "Arc"
+   ],
+   [
+    "Pierre",
+    "Pierre",
+    "Mur"
+   ],
+   [
+    "Mur",
+    "Planche",
+    "Maison"
+   ],
+   [
+    "Mur",
+    "Mur",
+    "Château"
+   ],
+   [
+    "Acier",
+    "Acier",
+    "Armure"
+   ],
+   [
+    "Armure",
+    "Épée",
+    "Chevalier"
+   ],
+   [
+    "Château",
+    "Chevalier",
+    "Roi"
+   ],
+   [
+    "Eau",
+    "Pierre",
+    "Puits"
+   ],
+   [
+    "Bois",
+    "Feu",
+    "Torche"
+   ],
+   [
+    "Minerai",
+    "Minerai",
+    "Or"
+   ],
+   [
+    "Fer",
+    "Or",
+    "Anneau"
+   ]
+  ]
+ },
+ {
+  "id": "magie",
+  "nom": "Magie & Légendes",
+  "emoji": "🔮",
+  "base": [
+   "Feu",
+   "Eau",
+   "Terre",
+   "Air",
+   "Lune"
+  ],
+  "elements": {
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Terre": "🌍",
+   "Air": "💨",
+   "Lune": "🌙",
+   "Étincelle": "✨",
+   "Brume": "🌫️",
+   "Argile": "🏺",
+   "Cristal": "💎",
+   "Fiole": "🧪",
+   "Potion": "⚗️",
+   "Nuit": "🌃",
+   "Éclipse": "🌑",
+   "Étoile filante": "🌠",
+   "Génie": "🧞",
+   "Forêt": "🌲",
+   "Loup-garou": "🐺",
+   "Fée": "🧚",
+   "Baguette": "🪄",
+   "Sorcier": "🧙",
+   "Mer": "🌊",
+   "Sirène": "🧜",
+   "Dragon": "🐉",
+   "Golem": "🗿",
+   "Montagne": "⛰️",
+   "Tempête": "🌪️",
+   "Foudre": "⚡",
+   "Boule de cristal": "🔮",
+   "Archimage": "🌟"
+  },
+  "recettes": [
+   [
+    "Air",
+    "Feu",
+    "Étincelle"
+   ],
+   [
+    "Air",
+    "Eau",
+    "Brume"
+   ],
+   [
+    "Eau",
+    "Terre",
+    "Argile"
+   ],
+   [
+    "Feu",
+    "Terre",
+    "Cristal"
+   ],
+   [
+    "Cristal",
+    "Eau",
+    "Fiole"
+   ],
+   [
+    "Fiole",
+    "Lune",
+    "Potion"
+   ],
+   [
+    "Air",
+    "Lune",
+    "Nuit"
+   ],
+   [
+    "Feu",
+    "Lune",
+    "Éclipse"
+   ],
+   [
+    "Étincelle",
+    "Nuit",
+    "Étoile filante"
+   ],
+   [
+    "Étoile filante",
+    "Potion",
+    "Génie"
+   ],
+   [
+    "Brume",
+    "Terre",
+    "Forêt"
+   ],
+   [
+    "Forêt",
+    "Lune",
+    "Loup-garou"
+   ],
+   [
+    "Étincelle",
+    "Forêt",
+    "Fée"
+   ],
+   [
+    "Cristal",
+    "Fée",
+    "Baguette"
+   ],
+   [
+    "Baguette",
+    "Potion",
+    "Sorcier"
+   ],
+   [
+    "Eau",
+    "Eau",
+    "Mer"
+   ],
+   [
+    "Lune",
+    "Mer",
+    "Sirène"
+   ],
+   [
+    "Éclipse",
+    "Feu",
+    "Dragon"
+   ],
+   [
+    "Argile",
+    "Étincelle",
+    "Golem"
+   ],
+   [
+    "Terre",
+    "Terre",
+    "Montagne"
+   ],
+   [
+    "Air",
+    "Air",
+    "Tempête"
+   ],
+   [
+    "Étincelle",
+    "Tempête",
+    "Foudre"
+   ],
+   [
+    "Cristal",
+    "Lune",
+    "Boule de cristal"
+   ],
+   [
+    "Foudre",
+    "Sorcier",
+    "Archimage"
+   ]
+  ]
+ },
+ {
+  "id": "peinture",
+  "nom": "Atelier de peinture",
+  "emoji": "🎨",
+  "base": [
+   "Rouge",
+   "Jaune",
+   "Bleu",
+   "Blanc",
+   "Noir"
+  ],
+  "elements": {
+   "Rouge": "🔴",
+   "Jaune": "🟡",
+   "Bleu": "🔵",
+   "Blanc": "⚪",
+   "Noir": "⚫",
+   "Orange": "🟠",
+   "Vert": "🟢",
+   "Violet": "🟣",
+   "Rose": "🌸",
+   "Gris": "🌫️",
+   "Marron": "🟤",
+   "Bleu ciel": "🌤️",
+   "Vert menthe": "🍃",
+   "Citron vert": "🍋",
+   "Turquoise": "🐬",
+   "Lavande": "💜",
+   "Magenta": "🌺",
+   "Saumon": "🍣",
+   "Pêche": "🍑",
+   "Vermillon": "🍅",
+   "Beige": "🥜",
+   "Ocre": "🍂",
+   "Chocolat": "🍫",
+   "Indigo": "🫐",
+   "Bleu nuit": "🌌",
+   "Bordeaux": "🍷",
+   "Ivoire": "🐘",
+   "Vert sapin": "🌲",
+   "Ardoise": "🌧️",
+   "Doré": "🏅"
+  },
+  "recettes": [
+   [
+    "Jaune",
+    "Rouge",
+    "Orange"
+   ],
+   [
+    "Bleu",
+    "Jaune",
+    "Vert"
+   ],
+   [
+    "Bleu",
+    "Rouge",
+    "Violet"
+   ],
+   [
+    "Blanc",
+    "Rouge",
+    "Rose"
+   ],
+   [
+    "Blanc",
+    "Noir",
+    "Gris"
+   ],
+   [
+    "Bleu",
+    "Orange",
+    "Marron"
+   ],
+   [
+    "Bleu",
+    "Blanc",
+    "Bleu ciel"
+   ],
+   [
+    "Blanc",
+    "Vert",
+    "Vert menthe"
+   ],
+   [
+    "Jaune",
+    "Vert",
+    "Citron vert"
+   ],
+   [
+    "Bleu",
+    "Vert",
+    "Turquoise"
+   ],
+   [
+    "Blanc",
+    "Violet",
+    "Lavande"
+   ],
+   [
+    "Rouge",
+    "Violet",
+    "Magenta"
+   ],
+   [
+    "Jaune",
+    "Rose",
+    "Saumon"
+   ],
+   [
+    "Blanc",
+    "Orange",
+    "Pêche"
+   ],
+   [
+    "Orange",
+    "Rouge",
+    "Vermillon"
+   ],
+   [
+    "Blanc",
+    "Marron",
+    "Beige"
+   ],
+   [
+    "Jaune",
+    "Marron",
+    "Ocre"
+   ],
+   [
+    "Marron",
+    "Noir",
+    "Chocolat"
+   ],
+   [
+    "Bleu",
+    "Violet",
+    "Indigo"
+   ],
+   [
+    "Bleu",
+    "Noir",
+    "Bleu nuit"
+   ],
+   [
+    "Noir",
+    "Rouge",
+    "Bordeaux"
+   ],
+   [
+    "Blanc",
+    "Jaune",
+    "Ivoire"
+   ],
+   [
+    "Noir",
+    "Vert",
+    "Vert sapin"
+   ],
+   [
+    "Bleu",
+    "Gris",
+    "Ardoise"
+   ],
+   [
+    "Jaune",
+    "Orange",
+    "Doré"
+   ]
+  ]
+ },
+ {
+  "id": "meteo",
+  "nom": "Météo & Saisons",
+  "emoji": "🌦️",
+  "base": [
+   "Eau",
+   "Air",
+   "Soleil",
+   "Froid",
+   "Terre"
+  ],
+  "elements": {
+   "Eau": "💧",
+   "Air": "💨",
+   "Soleil": "☀️",
+   "Froid": "🥶",
+   "Terre": "🌍",
+   "Nuage": "☁️",
+   "Vapeur": "♨️",
+   "Glace": "🧊",
+   "Vent glacial": "🌬️",
+   "Neige": "❄️",
+   "Pluie": "🌧️",
+   "Arc-en-ciel": "🌈",
+   "Orage": "⛈️",
+   "Tempête": "🌀",
+   "Éclaircie": "🌤️",
+   "Déluge": "🌊",
+   "Boue": "🟫",
+   "Désert": "🏜️",
+   "Mirage": "🌅",
+   "Montagne": "🏔️",
+   "Bonhomme de neige": "⛄",
+   "Banquise": "🐧",
+   "Rivière": "🏞️",
+   "Vallée": "🌄",
+   "Canicule": "🥵",
+   "Sécheresse": "🌵",
+   "Printemps": "🌷",
+   "Été": "🏖️",
+   "Automne": "🍂",
+   "Hiver": "🧣"
+  },
+  "recettes": [
+   [
+    "Air",
+    "Eau",
+    "Nuage"
+   ],
+   [
+    "Eau",
+    "Soleil",
+    "Vapeur"
+   ],
+   [
+    "Eau",
+    "Froid",
+    "Glace"
+   ],
+   [
+    "Air",
+    "Froid",
+    "Vent glacial"
+   ],
+   [
+    "Froid",
+    "Nuage",
+    "Neige"
+   ],
+   [
+    "Eau",
+    "Nuage",
+    "Pluie"
+   ],
+   [
+    "Pluie",
+    "Soleil",
+    "Arc-en-ciel"
+   ],
+   [
+    "Nuage",
+    "Nuage",
+    "Orage"
+   ],
+   [
+    "Air",
+    "Orage",
+    "Tempête"
+   ],
+   [
+    "Nuage",
+    "Soleil",
+    "Éclaircie"
+   ],
+   [
+    "Eau",
+    "Orage",
+    "Déluge"
+   ],
+   [
+    "Pluie",
+    "Terre",
+    "Boue"
+   ],
+   [
+    "Soleil",
+    "Terre",
+    "Désert"
+   ],
+   [
+    "Désert",
+    "Vapeur",
+    "Mirage"
+   ],
+   [
+    "Neige",
+    "Terre",
+    "Montagne"
+   ],
+   [
+    "Neige",
+    "Neige",
+    "Bonhomme de neige"
+   ],
+   [
+    "Glace",
+    "Glace",
+    "Banquise"
+   ],
+   [
+    "Pluie",
+    "Pluie",
+    "Rivière"
+   ],
+   [
+    "Rivière",
+    "Terre",
+    "Vallée"
+   ],
+   [
+    "Soleil",
+    "Soleil",
+    "Canicule"
+   ],
+   [
+    "Canicule",
+    "Terre",
+    "Sécheresse"
+   ],
+   [
+    "Éclaircie",
+    "Terre",
+    "Printemps"
+   ],
+   [
+    "Éclaircie",
+    "Soleil",
+    "Été"
+   ],
+   [
+    "Terre",
+    "Vent glacial",
+    "Automne"
+   ],
+   [
+    "Neige",
+    "Vent glacial",
+    "Hiver"
+   ]
+  ]
+ },
+ {
+  "id": "espace",
+  "nom": "Conquête spatiale",
+  "emoji": "🚀",
+  "base": [
+   "Gaz",
+   "Pierre",
+   "Glace",
+   "Énergie",
+   "Feu"
+  ],
+  "elements": {
+   "Gaz": "💨",
+   "Pierre": "🪨",
+   "Glace": "🧊",
+   "Énergie": "⚡",
+   "Feu": "🔥",
+   "Nébuleuse": "🌫️",
+   "Étoile": "⭐",
+   "Astéroïde": "🌑",
+   "Comète": "☄️",
+   "Planète": "🪐",
+   "Lune": "🌙",
+   "Galaxie": "🌌",
+   "Atmosphère": "🌐",
+   "Terre": "🌍",
+   "Vie": "🧬",
+   "Humain": "🧑",
+   "Métal": "⚙️",
+   "Fusée": "🚀",
+   "Astronaute": "🧑‍🚀",
+   "Alunissage": "🌕",
+   "Supernova": "💥",
+   "Trou noir": "🕳️",
+   "Eau": "💧",
+   "Satellite": "🛰️"
+  },
+  "recettes": [
+   [
+    "Gaz",
+    "Gaz",
+    "Nébuleuse"
+   ],
+   [
+    "Énergie",
+    "Nébuleuse",
+    "Étoile"
+   ],
+   [
+    "Pierre",
+    "Pierre",
+    "Astéroïde"
+   ],
+   [
+    "Glace",
+    "Pierre",
+    "Comète"
+   ],
+   [
+    "Étoile",
+    "Pierre",
+    "Planète"
+   ],
+   [
+    "Pierre",
+    "Planète",
+    "Lune"
+   ],
+   [
+    "Étoile",
+    "Étoile",
+    "Galaxie"
+   ],
+   [
+    "Gaz",
+    "Planète",
+    "Atmosphère"
+   ],
+   [
+    "Atmosphère",
+    "Glace",
+    "Terre"
+   ],
+   [
+    "Énergie",
+    "Terre",
+    "Vie"
+   ],
+   [
+    "Feu",
+    "Vie",
+    "Humain"
+   ],
+   [
+    "Énergie",
+    "Pierre",
+    "Métal"
+   ],
+   [
+    "Feu",
+    "Métal",
+    "Fusée"
+   ],
+   [
+    "Fusée",
+    "Humain",
+    "Astronaute"
+   ],
+   [
+    "Fusée",
+    "Lune",
+    "Alunissage"
+   ],
+   [
+    "Énergie",
+    "Étoile",
+    "Supernova"
+   ],
+   [
+    "Supernova",
+    "Supernova",
+    "Trou noir"
+   ],
+   [
+    "Énergie",
+    "Glace",
+    "Eau"
+   ],
+   [
+    "Énergie",
+    "Planète",
+    "Satellite"
+   ]
+  ]
+ },
+ {
+  "id": "jardin",
+  "nom": "Jardin & Vivant",
+  "emoji": "🌱",
+  "base": [
+   "Graine",
+   "Terre",
+   "Eau",
+   "Soleil"
+  ],
+  "elements": {
+   "Graine": "🌰",
+   "Terre": "🌍",
+   "Eau": "💧",
+   "Soleil": "☀️",
+   "Pousse": "🌱",
+   "Plante": "🪴",
+   "Fleur": "🌸",
+   "Bouquet": "💐",
+   "Tournesol": "🌻",
+   "Haie": "🌿",
+   "Blé": "🌾",
+   "Nectar": "🌺",
+   "Abeille": "🐝",
+   "Miel": "🍯",
+   "Ruche": "🛖",
+   "Boue": "🟫",
+   "Rizière": "🍚",
+   "Arbre": "🌳",
+   "Pomme": "🍎",
+   "Jus": "🧃",
+   "Compost": "🪱",
+   "Potager": "🥕",
+   "Récolte": "🧺",
+   "Oiseau": "🐦",
+   "Prairie": "🌼",
+   "Papillon": "🦋"
+  },
+  "recettes": [
+   [
+    "Graine",
+    "Terre",
+    "Pousse"
+   ],
+   [
+    "Eau",
+    "Pousse",
+    "Plante"
+   ],
+   [
+    "Plante",
+    "Soleil",
+    "Fleur"
+   ],
+   [
+    "Fleur",
+    "Fleur",
+    "Bouquet"
+   ],
+   [
+    "Fleur",
+    "Soleil",
+    "Tournesol"
+   ],
+   [
+    "Plante",
+    "Plante",
+    "Haie"
+   ],
+   [
+    "Pousse",
+    "Soleil",
+    "Blé"
+   ],
+   [
+    "Eau",
+    "Fleur",
+    "Nectar"
+   ],
+   [
+    "Fleur",
+    "Nectar",
+    "Abeille"
+   ],
+   [
+    "Abeille",
+    "Fleur",
+    "Miel"
+   ],
+   [
+    "Abeille",
+    "Abeille",
+    "Ruche"
+   ],
+   [
+    "Eau",
+    "Terre",
+    "Boue"
+   ],
+   [
+    "Boue",
+    "Graine",
+    "Rizière"
+   ],
+   [
+    "Pousse",
+    "Pousse",
+    "Arbre"
+   ],
+   [
+    "Arbre",
+    "Soleil",
+    "Pomme"
+   ],
+   [
+    "Eau",
+    "Pomme",
+    "Jus"
+   ],
+   [
+    "Pomme",
+    "Terre",
+    "Compost"
+   ],
+   [
+    "Compost",
+    "Graine",
+    "Potager"
+   ],
+   [
+    "Potager",
+    "Soleil",
+    "Récolte"
+   ],
+   [
+    "Arbre",
+    "Pomme",
+    "Oiseau"
+   ],
+   [
+    "Fleur",
+    "Terre",
+    "Prairie"
+   ],
+   [
+    "Prairie",
+    "Soleil",
+    "Papillon"
+   ]
+  ]
+ }
+]

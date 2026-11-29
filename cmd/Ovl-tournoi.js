@@ -27,14 +27,15 @@ ovlcmd(
     nom_cmd: "tournoi",
     classe: CLASSE,
     react: "🏆",
-    desc: "Créer un tournoi multijoueurs (élimination, poules, ligue, manches)",
+    desc: "Tournoi d'alchimie multijoueurs (élimination, poules, ligue, manches). Ex : .tournoi elimination 16 20 — puis les joueurs combinent des éléments, ex : eau + feu",
   },
   async (jid, ovl, ctx) => {
     const { arg, repondre, prefixe, nom_Groupe, auteur_Message } = ctx;
     if (!controle(ctx, true)) return;
     if ((arg[0] || "").toLowerCase() === "aide") {
       return repondre(
-        `🏆 *TOURNOI — AIDE*\n\n*${prefixe}tournoi [format] [joueurs] [durée] [questions]*\nEx : *${prefixe}tournoi elimination 16 20*\n\n` +
+        `🧪 *ALCHIMIE — AIDE*\n\nUn jeu où l'on *combine deux éléments* avec le signe *+* pour en créer de nouveaux. Seul le bot connaît les recettes secrètes !\n📝 Exemple : écrivez *eau + feu* → le bot répond ✅ 💧 Eau ➕ 🔥 Feu ➜ ♨️ *Vapeur* (ou « invalide » si la recette n'existe pas).\n\n` +
+        `🏆 *Tournoi* (défis d'alchimie, plusieurs formats) ou 🌪️ *Bataille* (découvrir le plus de recettes) :\n\n*${prefixe}tournoi [format] [joueurs] [durée] [questions]*\nEx : *${prefixe}tournoi elimination 16 20*\n*${prefixe}bataille [joueurs] [durée]*\n\n` +
         `Formats : *elimination*, *poules*, *ligue* (tous contre tous), *manches* (manches successives)\n\n` +
         `*${prefixe}rejoindre* · *${prefixe}participants* · *${prefixe}tournoi_info*\n*${prefixe}lancer* · *${prefixe}annuler_tournoi*\n` +
         `*${prefixe}tournoi_param* max|duree|format|questions <valeur>\n*${prefixe}tournoi_inscriptions* ouvrir|fermer\n` +
@@ -62,7 +63,7 @@ ovlcmd(
     nom_cmd: "bataille",
     classe: CLASSE,
     react: "🌪️",
-    desc: "Bataille générale : thème secret commun, propositions dans le groupe, classement",
+    desc: "Bataille d'alchimie : découvrez les recettes secrètes en combinant des éléments dans le groupe. Ex : eau + feu → ♨️ Vapeur",
   },
   async (jid, ovl, ctx) => {
     const { arg, prefixe, nom_Groupe, auteur_Message } = ctx;
@@ -210,7 +211,7 @@ if (!global.__OVL_COUPE_PUBLIC) {
   })();
 }
 
-// Écoute des messages du groupe : réponses des joueurs (tournoi) et propositions (bataille).
+// Écoute des messages du groupe : réponses des défis (tournoi) et combinaisons « élément + élément » (bataille).
 // Enregistré une seule fois : le chargeur du bot ré-exécute les fichiers de cmd/ à chaque reconnexion.
 if (!global.__OVL_COUPE_ECOUTE) {
   global.__OVL_COUPE_ECOUTE = true;
@@ -220,7 +221,7 @@ if (!global.__OVL_COUPE_ECOUTE) {
       if (!ctx.verif_Groupe) return;
       const ms = ctx.ms || {};
       const key = ms.key || {};
-      await coupe.onGroupe(ovl, { groupe: jid, auteur: ctx.auteur_Message, texte: ctx.texte, idMsg: key.id, deMoi: !!key.fromMe, cle: key });
+      await coupe.onGroupe(ovl, { groupe: jid, auteur: ctx.auteur_Message, texte: ctx.texte, idMsg: key.id, deMoi: !!key.fromMe, ms });
     }
   );
 }

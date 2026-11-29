@@ -40,11 +40,38 @@ const TournoiProfil = sequelize.define(
   { tableName: "tournoi_profil", timestamps: false }
 );
 
-(async () => {
+// Rotation des thèmes d'alchimie : un « paquet » mélangé par groupe, tiré sans remise
+const TournoiDeck = sequelize.define(
+  "TournoiDeck",
+  {
+    id: { type: DataTypes.STRING, primaryKey: true },
+    restants: { type: DataTypes.TEXT, defaultValue: "[]" },
+    dernier: { type: DataTypes.STRING, defaultValue: "" },
+  },
+  { tableName: "tournoi_deck", timestamps: false }
+);
+
+// Les tables sont créées au chargement ; chaque fonction attend cette création avant d'écrire/lire
+const prete = (async () => {
   await TournoiProfil.sync();
+  await TournoiDeck.sync();
 })();
 
+async function lireDeck(id) {
+  await prete;
+  const d = await TournoiDeck.findOne({ where: { id } });
+  if (!d) return null;
+  let restants = [];
+  try { restants = JSON.parse(d.restants || "[]"); } catch {}
+  return { restants, dernier: d.dernier || null };
+}
+async function ecrireDeck(id, restants, dernier) {
+  await prete;
+  await TournoiDeck.upsert({ id, restants: JSON.stringify(restants), dernier: dernier || "" });
+}
+
 async function getProfil(id) {
+  await prete;
   const p = await TournoiProfil.findOne({ where: { id } });
   if (!p) return null;
   const d = p.dataValues;
@@ -58,6 +85,7 @@ async function getProfil(id) {
  * delta : { rang, n, points, bonnes, bataille, decouvertes: { theme: [items] }, gain }
  */
 async function majProfil(id, pseudo, delta = {}) {
+  await prete;
   const [p] = await TournoiProfil.findOrCreate({
     where: { id },
     defaults: { pseudo: pseudo || "Joueur" },
@@ -83,6 +111,7 @@ async function majProfil(id, pseudo, delta = {}) {
 }
 
 async function topProfils(limit = 10) {
+  await prete;
   const l = await TournoiProfil.findAll({
     order: [["victoires", "DESC"], ["points", "DESC"]],
     limit,
@@ -90,4 +119,4 @@ async function topProfils(limit = 10) {
   return l.map((x) => ({ ...x.dataValues, points: Number(x.points) }));
 }
 
-module.exports = { TournoiProfil, getProfil, majProfil, topProfils };
+module.exports = { TournoiProfil, TournoiDeck, getProfil, majProfil, topProfils, lireDeck, ecrireDeck };
