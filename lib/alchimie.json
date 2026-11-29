@@ -44,7 +44,24 @@
    "Poisson": "🐟",
    "Oiseau": "🐦",
    "Animal": "🐾",
-   "Humain": "🧑"
+   "Humain": "🧑",
+   "Volcan": "🗻",
+   "Algue": "🌿",
+   "Forêt": "🌲",
+   "Loup": "🐺",
+   "Maison": "🏠",
+   "Famille": "👪",
+   "Village": "🏘️",
+   "Outil": "🔨",
+   "Plage": "🏖️",
+   "Lunettes": "👓",
+   "Galaxie": "🌌",
+   "Baleine": "🐋",
+   "Jardin": "🏡",
+   "Fleur": "🌸",
+   "Ouragan": "🌪️",
+   "Bonhomme de neige": "⛄",
+   "Diamant": "💎"
   },
   "recettes": [
    [
@@ -201,6 +218,91 @@
     "Animal",
     "Feu",
     "Humain"
+   ],
+   [
+    "Lave",
+    "Lave",
+    "Volcan"
+   ],
+   [
+    "Eau",
+    "Plante",
+    "Algue"
+   ],
+   [
+    "Arbre",
+    "Arbre",
+    "Forêt"
+   ],
+   [
+    "Animal",
+    "Forêt",
+    "Loup"
+   ],
+   [
+    "Brique",
+    "Brique",
+    "Maison"
+   ],
+   [
+    "Humain",
+    "Maison",
+    "Famille"
+   ],
+   [
+    "Humain",
+    "Humain",
+    "Village"
+   ],
+   [
+    "Humain",
+    "Métal",
+    "Outil"
+   ],
+   [
+    "Eau",
+    "Sable",
+    "Plage"
+   ],
+   [
+    "Humain",
+    "Verre",
+    "Lunettes"
+   ],
+   [
+    "Étoile",
+    "Étoile",
+    "Galaxie"
+   ],
+   [
+    "Animal",
+    "Océan",
+    "Baleine"
+   ],
+   [
+    "Humain",
+    "Plante",
+    "Jardin"
+   ],
+   [
+    "Plante",
+    "Soleil",
+    "Fleur"
+   ],
+   [
+    "Tempête",
+    "Tempête",
+    "Ouragan"
+   ],
+   [
+    "Humain",
+    "Neige",
+    "Bonhomme de neige"
+   ],
+   [
+    "Charbon",
+    "Charbon",
+    "Diamant"
    ]
   ]
  },
@@ -244,7 +346,14 @@
    "Appareil à flan": "🍥",
    "Flan": "🍮",
    "Crêpe chantilly": "🥞",
-   "Entremets": "🍨"
+   "Entremets": "🍨",
+   "Pâtes": "🍝",
+   "Pain perdu": "🥖",
+   "Limonade": "🥤",
+   "Chocolat chaud": "🍫",
+   "Beurre": "🧈",
+   "Pâte brisée": "🫓",
+   "Tarte": "🥧"
   },
   "recettes": [
    [
@@ -356,6 +465,41 @@
     "Biscuit",
     "Crème",
     "Entremets"
+   ],
+   [
+    "Oeuf",
+    "Pâte",
+    "Pâtes"
+   ],
+   [
+    "Oeuf",
+    "Pain",
+    "Pain perdu"
+   ],
+   [
+    "Eau",
+    "Sirop",
+    "Limonade"
+   ],
+   [
+    "Lait chaud",
+    "Sucre",
+    "Chocolat chaud"
+   ],
+   [
+    "Crème",
+    "Crème",
+    "Beurre"
+   ],
+   [
+    "Beurre",
+    "Pâte",
+    "Pâte brisée"
+   ],
+   [
+    "Feu",
+    "Pâte brisée",
+    "Tarte"
    ]
   ]
  },
@@ -393,11 +537,19 @@
    "Château": "🏰",
    "Armure": "🪖",
    "Chevalier": "🤺",
-   "Roi": "👑",
+   "Roi": "🤴",
    "Puits": "🪣",
    "Torche": "🕯️",
    "Or": "🪙",
-   "Anneau": "💍"
+   "Anneau": "💍",
+   "Lingot": "🟨",
+   "Couronne": "👑",
+   "Enclume": "⚒️",
+   "Forge": "🏭",
+   "Donjon": "🏯",
+   "Douve": "🌊",
+   "Pont-levis": "🌉",
+   "Trésor": "💰"
   },
   "recettes": [
    [
@@ -509,6 +661,46 @@
     "Fer",
     "Or",
     "Anneau"
+   ],
+   [
+    "Or",
+    "Or",
+    "Lingot"
+   ],
+   [
+    "Or",
+    "Roi",
+    "Couronne"
+   ],
+   [
+    "Fer",
+    "Marteau",
+    "Enclume"
+   ],
+   [
+    "Enclume",
+    "Feu",
+    "Forge"
+   ],
+   [
+    "Château",
+    "Torche",
+    "Donjon"
+   ],
+   [
+    "Château",
+    "Eau",
+    "Douve"
+   ],
+   [
+    "Douve",
+    "Planche",
+    "Pont-levis"
+   ],
+   [
+    "Coffre",
+    "Or",
+    "Trésor"
    ]
   ]
  },
@@ -552,7 +744,15 @@
    "Tempête": "🌪️",
    "Foudre": "⚡",
    "Boule de cristal": "🔮",
-   "Archimage": "🌟"
+   "Archimage": "🌟",
+   "Pleine lune": "🌕",
+   "Cabane de sorcier": "🛖",
+   "Alchimiste": "🧪",
+   "Trésor du dragon": "💰",
+   "Lampe magique": "🪔",
+   "Licorne": "🦄",
+   "Élixir": "🧃",
+   "Prophétie": "📜"
   },
   "recettes": [
    [
@@ -674,6 +874,46 @@
     "Foudre",
     "Sorcier",
     "Archimage"
+   ],
+   [
+    "Lune",
+    "Lune",
+    "Pleine lune"
+   ],
+   [
+    "Forêt",
+    "Sorcier",
+    "Cabane de sorcier"
+   ],
+   [
+    "Fiole",
+    "Sorcier",
+    "Alchimiste"
+   ],
+   [
+    "Cristal",
+    "Dragon",
+    "Trésor du dragon"
+   ],
+   [
+    "Cristal",
+    "Génie",
+    "Lampe magique"
+   ],
+   [
+    "Brume",
+    "Fée",
+    "Licorne"
+   ],
+   [
+    "Cristal",
+    "Potion",
+    "Élixir"
+   ],
+   [
+    "Boule de cristal",
+    "Sorcier",
+    "Prophétie"
    ]
   ]
  },
@@ -718,7 +958,17 @@
    "Ivoire": "🐘",
    "Vert sapin": "🌲",
    "Ardoise": "🌧️",
-   "Doré": "🏅"
+   "Doré": "🏅",
+   "Aubergine": "🍆",
+   "Fuchsia": "🌷",
+   "Brique": "🧱",
+   "Rose pâle": "🎀",
+   "Cuivre": "🪙",
+   "Kaki": "🪖",
+   "Bronze": "🥉",
+   "Anthracite": "🌑",
+   "Argent": "🥈",
+   "Champagne": "🥂"
   },
   "recettes": [
    [
@@ -845,6 +1095,56 @@
     "Jaune",
     "Orange",
     "Doré"
+   ],
+   [
+    "Noir",
+    "Violet",
+    "Aubergine"
+   ],
+   [
+    "Rose",
+    "Violet",
+    "Fuchsia"
+   ],
+   [
+    "Marron",
+    "Rouge",
+    "Brique"
+   ],
+   [
+    "Blanc",
+    "Rose",
+    "Rose pâle"
+   ],
+   [
+    "Marron",
+    "Orange",
+    "Cuivre"
+   ],
+   [
+    "Marron",
+    "Vert",
+    "Kaki"
+   ],
+   [
+    "Doré",
+    "Marron",
+    "Bronze"
+   ],
+   [
+    "Gris",
+    "Noir",
+    "Anthracite"
+   ],
+   [
+    "Blanc",
+    "Gris",
+    "Argent"
+   ],
+   [
+    "Blanc",
+    "Doré",
+    "Champagne"
    ]
   ]
  },
@@ -885,11 +1185,21 @@
    "Rivière": "🏞️",
    "Vallée": "🌄",
    "Canicule": "🥵",
-   "Sécheresse": "🌵",
+   "Sécheresse": "🥀",
    "Printemps": "🌷",
    "Été": "🏖️",
    "Automne": "🍂",
-   "Hiver": "🧣"
+   "Hiver": "🧣",
+   "Grêle": "🌨️",
+   "Brouillard": "🌫️",
+   "Rosée": "🌿",
+   "Tornade": "🌪️",
+   "Aurore boréale": "🌌",
+   "Éclair": "⚡",
+   "Tonnerre": "🔊",
+   "Oasis": "🏝️",
+   "Cactus": "🌵",
+   "Igloo": "🛖"
   },
   "recettes": [
    [
@@ -1016,6 +1326,56 @@
     "Neige",
     "Vent glacial",
     "Hiver"
+   ],
+   [
+    "Pluie",
+    "Vent glacial",
+    "Grêle"
+   ],
+   [
+    "Nuage",
+    "Terre",
+    "Brouillard"
+   ],
+   [
+    "Eau",
+    "Vent glacial",
+    "Rosée"
+   ],
+   [
+    "Terre",
+    "Tempête",
+    "Tornade"
+   ],
+   [
+    "Neige",
+    "Soleil",
+    "Aurore boréale"
+   ],
+   [
+    "Orage",
+    "Terre",
+    "Éclair"
+   ],
+   [
+    "Air",
+    "Éclair",
+    "Tonnerre"
+   ],
+   [
+    "Désert",
+    "Eau",
+    "Oasis"
+   ],
+   [
+    "Désert",
+    "Pluie",
+    "Cactus"
+   ],
+   [
+    "Glace",
+    "Neige",
+    "Igloo"
    ]
   ]
  },
@@ -1054,7 +1414,18 @@
    "Supernova": "💥",
    "Trou noir": "🕳️",
    "Eau": "💧",
-   "Satellite": "🛰️"
+   "Satellite": "🛰️",
+   "Soleil": "☀️",
+   "Système solaire": "🌞",
+   "Extraterrestre": "👽",
+   "Soucoupe volante": "🛸",
+   "Mars": "🔴",
+   "Saturne": "🪐",
+   "Ceinture d'astéroïdes": "💫",
+   "Station spatiale": "🏗️",
+   "Éclipse": "🌑",
+   "Marée": "🌊",
+   "Étoile filante": "🌠"
   },
   "recettes": [
    [
@@ -1151,6 +1522,61 @@
     "Énergie",
     "Planète",
     "Satellite"
+   ],
+   [
+    "Étoile",
+    "Feu",
+    "Soleil"
+   ],
+   [
+    "Planète",
+    "Planète",
+    "Système solaire"
+   ],
+   [
+    "Planète",
+    "Vie",
+    "Extraterrestre"
+   ],
+   [
+    "Extraterrestre",
+    "Fusée",
+    "Soucoupe volante"
+   ],
+   [
+    "Feu",
+    "Planète",
+    "Mars"
+   ],
+   [
+    "Glace",
+    "Planète",
+    "Saturne"
+   ],
+   [
+    "Astéroïde",
+    "Astéroïde",
+    "Ceinture d'astéroïdes"
+   ],
+   [
+    "Humain",
+    "Satellite",
+    "Station spatiale"
+   ],
+   [
+    "Lune",
+    "Soleil",
+    "Éclipse"
+   ],
+   [
+    "Eau",
+    "Lune",
+    "Marée"
+   ],
+   [
+    "Atmosphère",
+    "Comète",
+    "Étoile filante"
    ]
   ]
  },
@@ -1190,7 +1616,15 @@
    "Récolte": "🧺",
    "Oiseau": "🐦",
    "Prairie": "🌼",
-   "Papillon": "🦋"
+   "Papillon": "🦋",
+   "Farine": "🫙",
+   "Pâte": "🥣",
+   "Verger": "🍏",
+   "Champ": "🌄",
+   "Moisson": "🚜",
+   "Coccinelle": "🐞",
+   "Escargot": "🐌",
+   "Champignon": "🍄"
   },
   "recettes": [
    [
@@ -1302,6 +1736,1831 @@
     "Prairie",
     "Soleil",
     "Papillon"
+   ],
+   [
+    "Blé",
+    "Blé",
+    "Farine"
+   ],
+   [
+    "Eau",
+    "Farine",
+    "Pâte"
+   ],
+   [
+    "Arbre",
+    "Arbre",
+    "Verger"
+   ],
+   [
+    "Prairie",
+    "Prairie",
+    "Champ"
+   ],
+   [
+    "Blé",
+    "Champ",
+    "Moisson"
+   ],
+   [
+    "Plante",
+    "Prairie",
+    "Coccinelle"
+   ],
+   [
+    "Boue",
+    "Plante",
+    "Escargot"
+   ],
+   [
+    "Boue",
+    "Compost",
+    "Champignon"
+   ]
+  ]
+ },
+ {
+  "id": "surnaturel",
+  "nom": "Surnaturel & Esprits",
+  "emoji": "👻",
+  "base": [
+   "Vie",
+   "Mort",
+   "Lune",
+   "Feu",
+   "Ombre",
+   "Lumière"
+  ],
+  "elements": {
+   "Vie": "🧬",
+   "Mort": "💀",
+   "Lune": "🌙",
+   "Feu": "🔥",
+   "Ombre": "🌑",
+   "Lumière": "✨",
+   "Fantôme": "👻",
+   "Âme": "💫",
+   "Esprit": "🌫️",
+   "Ténèbres": "⚫",
+   "Aura": "🌟",
+   "Ange": "👼",
+   "Démon": "😈",
+   "Enfer": "🌋",
+   "Paradis": "🕊️",
+   "Feu follet": "🕯️",
+   "Mort-vivant": "🧟",
+   "Vampire": "🧛",
+   "Loup-garou": "🐺",
+   "Nuit": "🌃",
+   "Rêve": "💭",
+   "Cauchemar": "😱",
+   "Médium": "🧙",
+   "Séance": "🔮",
+   "Tombe": "🪦",
+   "Cimetière": "⚰️",
+   "Maison hantée": "🏚️",
+   "Pacte": "📜",
+   "Ange déchu": "🖤",
+   "Faucheuse": "☠️",
+   "Renaissance": "🌅"
+  },
+  "recettes": [
+   [
+    "Mort",
+    "Ombre",
+    "Fantôme"
+   ],
+   [
+    "Lumière",
+    "Vie",
+    "Âme"
+   ],
+   [
+    "Âme",
+    "Ombre",
+    "Esprit"
+   ],
+   [
+    "Ombre",
+    "Ombre",
+    "Ténèbres"
+   ],
+   [
+    "Lumière",
+    "Lumière",
+    "Aura"
+   ],
+   [
+    "Âme",
+    "Aura",
+    "Ange"
+   ],
+   [
+    "Feu",
+    "Ténèbres",
+    "Démon"
+   ],
+   [
+    "Démon",
+    "Feu",
+    "Enfer"
+   ],
+   [
+    "Ange",
+    "Lumière",
+    "Paradis"
+   ],
+   [
+    "Esprit",
+    "Feu",
+    "Feu follet"
+   ],
+   [
+    "Mort",
+    "Vie",
+    "Mort-vivant"
+   ],
+   [
+    "Mort-vivant",
+    "Ombre",
+    "Vampire"
+   ],
+   [
+    "Lune",
+    "Vie",
+    "Loup-garou"
+   ],
+   [
+    "Lune",
+    "Ombre",
+    "Nuit"
+   ],
+   [
+    "Âme",
+    "Nuit",
+    "Rêve"
+   ],
+   [
+    "Ombre",
+    "Rêve",
+    "Cauchemar"
+   ],
+   [
+    "Esprit",
+    "Vie",
+    "Médium"
+   ],
+   [
+    "Esprit",
+    "Médium",
+    "Séance"
+   ],
+   [
+    "Mort",
+    "Nuit",
+    "Tombe"
+   ],
+   [
+    "Tombe",
+    "Tombe",
+    "Cimetière"
+   ],
+   [
+    "Fantôme",
+    "Tombe",
+    "Maison hantée"
+   ],
+   [
+    "Âme",
+    "Démon",
+    "Pacte"
+   ],
+   [
+    "Ange",
+    "Démon",
+    "Ange déchu"
+   ],
+   [
+    "Mort",
+    "Ténèbres",
+    "Faucheuse"
+   ],
+   [
+    "Lumière",
+    "Mort",
+    "Renaissance"
+   ]
+  ]
+ },
+ {
+  "id": "horreur",
+  "nom": "Horreur & Halloween",
+  "emoji": "🎃",
+  "base": [
+   "Citrouille",
+   "Os",
+   "Sang",
+   "Nuit",
+   "Lune",
+   "Araignée",
+   "Chauve-souris"
+  ],
+  "elements": {
+   "Citrouille": "🎃",
+   "Os": "🦴",
+   "Sang": "🩸",
+   "Nuit": "🌃",
+   "Lune": "🌙",
+   "Araignée": "🕷️",
+   "Chauve-souris": "🦇",
+   "Squelette": "💀",
+   "Cimetière": "⚰️",
+   "Vampire": "🧛",
+   "Zombie": "🧟",
+   "Lanterne de Jack": "🏮",
+   "Toile": "🕸️",
+   "Maison hantée": "🏚️",
+   "Loup-garou": "🐺",
+   "Pleine lune": "🌕",
+   "Sorcière": "🧙",
+   "Potion maudite": "🧪",
+   "Balai": "🧹",
+   "Frisson": "🥶",
+   "Cauchemar": "😱",
+   "Crypte": "🏛️",
+   "Horde": "👥",
+   "Épouvantail": "🌾",
+   "Momie": "🩹",
+   "Fantôme": "👻",
+   "Manoir maudit": "🏰",
+   "Hurlement": "📣",
+   "Malédiction": "🪄",
+   "Tombeau": "⚱️",
+   "Venin": "☠️"
+  },
+  "recettes": [
+   [
+    "Os",
+    "Os",
+    "Squelette"
+   ],
+   [
+    "Nuit",
+    "Os",
+    "Cimetière"
+   ],
+   [
+    "Chauve-souris",
+    "Sang",
+    "Vampire"
+   ],
+   [
+    "Squelette",
+    "Sang",
+    "Zombie"
+   ],
+   [
+    "Citrouille",
+    "Nuit",
+    "Lanterne de Jack"
+   ],
+   [
+    "Araignée",
+    "Araignée",
+    "Toile"
+   ],
+   [
+    "Cimetière",
+    "Toile",
+    "Maison hantée"
+   ],
+   [
+    "Lune",
+    "Sang",
+    "Loup-garou"
+   ],
+   [
+    "Lune",
+    "Nuit",
+    "Pleine lune"
+   ],
+   [
+    "Chauve-souris",
+    "Lune",
+    "Sorcière"
+   ],
+   [
+    "Sang",
+    "Sorcière",
+    "Potion maudite"
+   ],
+   [
+    "Nuit",
+    "Sorcière",
+    "Balai"
+   ],
+   [
+    "Nuit",
+    "Sang",
+    "Frisson"
+   ],
+   [
+    "Frisson",
+    "Squelette",
+    "Cauchemar"
+   ],
+   [
+    "Cimetière",
+    "Vampire",
+    "Crypte"
+   ],
+   [
+    "Zombie",
+    "Zombie",
+    "Horde"
+   ],
+   [
+    "Citrouille",
+    "Os",
+    "Épouvantail"
+   ],
+   [
+    "Os",
+    "Toile",
+    "Momie"
+   ],
+   [
+    "Lune",
+    "Squelette",
+    "Fantôme"
+   ],
+   [
+    "Fantôme",
+    "Maison hantée",
+    "Manoir maudit"
+   ],
+   [
+    "Loup-garou",
+    "Pleine lune",
+    "Hurlement"
+   ],
+   [
+    "Potion maudite",
+    "Sorcière",
+    "Malédiction"
+   ],
+   [
+    "Crypte",
+    "Momie",
+    "Tombeau"
+   ],
+   [
+    "Araignée",
+    "Sang",
+    "Venin"
+   ]
+  ]
+ },
+ {
+  "id": "mythologie",
+  "nom": "Mythologie antique",
+  "emoji": "🏛️",
+  "base": [
+   "Feu",
+   "Eau",
+   "Terre",
+   "Air",
+   "Foudre",
+   "Or",
+   "Vie"
+  ],
+  "elements": {
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Terre": "🌍",
+   "Air": "💨",
+   "Foudre": "⚡",
+   "Or": "🪙",
+   "Vie": "🧬",
+   "Zeus": "🌩️",
+   "Mer": "🌊",
+   "Poséidon": "🔱",
+   "Labyrinthe": "🌀",
+   "Hadès": "🌑",
+   "Olympe": "🏔️",
+   "Héphaïstos": "🔨",
+   "Cheval": "🐴",
+   "Licorne": "🦄",
+   "Pégase": "🐎",
+   "Phénix": "🦅",
+   "Hydre": "🐲",
+   "Minotaure": "🐂",
+   "Cerbère": "🐕",
+   "Titan": "🗿",
+   "Sirène": "🧜",
+   "Soleil": "☀️",
+   "Apollon": "🎶",
+   "Héraclès": "💪",
+   "Ambroisie": "🍯",
+   "Immortalité": "♾️",
+   "Méduse": "🐍",
+   "Atlantide": "🏝️"
+  },
+  "recettes": [
+   [
+    "Air",
+    "Foudre",
+    "Zeus"
+   ],
+   [
+    "Eau",
+    "Eau",
+    "Mer"
+   ],
+   [
+    "Foudre",
+    "Mer",
+    "Poséidon"
+   ],
+   [
+    "Terre",
+    "Terre",
+    "Labyrinthe"
+   ],
+   [
+    "Feu",
+    "Labyrinthe",
+    "Hadès"
+   ],
+   [
+    "Terre",
+    "Zeus",
+    "Olympe"
+   ],
+   [
+    "Feu",
+    "Or",
+    "Héphaïstos"
+   ],
+   [
+    "Terre",
+    "Vie",
+    "Cheval"
+   ],
+   [
+    "Cheval",
+    "Or",
+    "Licorne"
+   ],
+   [
+    "Air",
+    "Cheval",
+    "Pégase"
+   ],
+   [
+    "Feu",
+    "Vie",
+    "Phénix"
+   ],
+   [
+    "Mer",
+    "Vie",
+    "Hydre"
+   ],
+   [
+    "Labyrinthe",
+    "Vie",
+    "Minotaure"
+   ],
+   [
+    "Hadès",
+    "Vie",
+    "Cerbère"
+   ],
+   [
+    "Foudre",
+    "Terre",
+    "Titan"
+   ],
+   [
+    "Mer",
+    "Or",
+    "Sirène"
+   ],
+   [
+    "Feu",
+    "Feu",
+    "Soleil"
+   ],
+   [
+    "Or",
+    "Soleil",
+    "Apollon"
+   ],
+   [
+    "Vie",
+    "Zeus",
+    "Héraclès"
+   ],
+   [
+    "Eau",
+    "Or",
+    "Ambroisie"
+   ],
+   [
+    "Ambroisie",
+    "Vie",
+    "Immortalité"
+   ],
+   [
+    "Hadès",
+    "Hydre",
+    "Méduse"
+   ],
+   [
+    "Mer",
+    "Titan",
+    "Atlantide"
+   ]
+  ]
+ },
+ {
+  "id": "ocean",
+  "nom": "Océan & Pirates",
+  "emoji": "⚓",
+  "base": [
+   "Eau",
+   "Sable",
+   "Vent",
+   "Bois",
+   "Or",
+   "Soleil",
+   "Vie"
+  ],
+  "elements": {
+   "Eau": "💧",
+   "Sable": "🏜️",
+   "Vent": "🌬️",
+   "Bois": "🪵",
+   "Or": "🪙",
+   "Soleil": "☀️",
+   "Vie": "🧬",
+   "Mer": "🌊",
+   "Plage": "🏖️",
+   "Planche": "🪧",
+   "Bateau": "⛴️",
+   "Voilier": "⛵",
+   "Pirate": "🏴‍☠️",
+   "Galion": "🚢",
+   "Trésor": "💰",
+   "Coffre au trésor": "🧰",
+   "Île au trésor": "🏝️",
+   "Vague": "🏄",
+   "Tempête": "🌀",
+   "Naufrage": "🆘",
+   "Sel": "🧂",
+   "Poisson": "🐟",
+   "Banc de poissons": "🐠",
+   "Dauphin": "🐬",
+   "Baleine": "🐋",
+   "Requin": "🦈",
+   "Crabe": "🦀",
+   "Tortue": "🐢",
+   "Perroquet": "🦜",
+   "Kraken": "🐙",
+   "Radeau": "🛶"
+  },
+  "recettes": [
+   [
+    "Eau",
+    "Eau",
+    "Mer"
+   ],
+   [
+    "Mer",
+    "Sable",
+    "Plage"
+   ],
+   [
+    "Bois",
+    "Bois",
+    "Planche"
+   ],
+   [
+    "Bois",
+    "Mer",
+    "Bateau"
+   ],
+   [
+    "Bateau",
+    "Vent",
+    "Voilier"
+   ],
+   [
+    "Bateau",
+    "Or",
+    "Pirate"
+   ],
+   [
+    "Pirate",
+    "Voilier",
+    "Galion"
+   ],
+   [
+    "Or",
+    "Sable",
+    "Trésor"
+   ],
+   [
+    "Pirate",
+    "Trésor",
+    "Coffre au trésor"
+   ],
+   [
+    "Sable",
+    "Trésor",
+    "Île au trésor"
+   ],
+   [
+    "Mer",
+    "Vent",
+    "Vague"
+   ],
+   [
+    "Vague",
+    "Vent",
+    "Tempête"
+   ],
+   [
+    "Bateau",
+    "Tempête",
+    "Naufrage"
+   ],
+   [
+    "Mer",
+    "Soleil",
+    "Sel"
+   ],
+   [
+    "Mer",
+    "Vie",
+    "Poisson"
+   ],
+   [
+    "Poisson",
+    "Poisson",
+    "Banc de poissons"
+   ],
+   [
+    "Poisson",
+    "Vague",
+    "Dauphin"
+   ],
+   [
+    "Dauphin",
+    "Dauphin",
+    "Baleine"
+   ],
+   [
+    "Naufrage",
+    "Poisson",
+    "Requin"
+   ],
+   [
+    "Sable",
+    "Vie",
+    "Crabe"
+   ],
+   [
+    "Plage",
+    "Vie",
+    "Tortue"
+   ],
+   [
+    "Pirate",
+    "Vie",
+    "Perroquet"
+   ],
+   [
+    "Baleine",
+    "Tempête",
+    "Kraken"
+   ],
+   [
+    "Eau",
+    "Planche",
+    "Radeau"
+   ]
+  ]
+ },
+ {
+  "id": "animaux",
+  "nom": "Animaux & Ferme",
+  "emoji": "🐄",
+  "base": [
+   "Terre",
+   "Eau",
+   "Herbe",
+   "Oeuf",
+   "Vie",
+   "Air",
+   "Soleil"
+  ],
+  "elements": {
+   "Terre": "🌍",
+   "Eau": "💧",
+   "Herbe": "🌿",
+   "Oeuf": "🥚",
+   "Vie": "🧬",
+   "Air": "💨",
+   "Soleil": "☀️",
+   "Poussin": "🐥",
+   "Poule": "🐔",
+   "Poulailler": "🛖",
+   "Canard": "🦆",
+   "Cygne": "🦢",
+   "Pré": "🏞️",
+   "Mouton": "🐑",
+   "Troupeau": "🐏",
+   "Vache": "🐄",
+   "Lait": "🥛",
+   "Laine": "🧶",
+   "Pull": "🧥",
+   "Cheval": "🐴",
+   "Poisson": "🐟",
+   "Grenouille": "🐸",
+   "Oiseau": "🐦",
+   "Aigle": "🦅",
+   "Pingouin": "🐧",
+   "Savane": "🌾",
+   "Lion": "🦁",
+   "Zèbre": "🦓",
+   "Girafe": "🦒",
+   "Éléphant": "🐘",
+   "Chat": "🐱",
+   "Chien": "🐶"
+  },
+  "recettes": [
+   [
+    "Oeuf",
+    "Soleil",
+    "Poussin"
+   ],
+   [
+    "Herbe",
+    "Poussin",
+    "Poule"
+   ],
+   [
+    "Poule",
+    "Poule",
+    "Poulailler"
+   ],
+   [
+    "Eau",
+    "Poule",
+    "Canard"
+   ],
+   [
+    "Canard",
+    "Soleil",
+    "Cygne"
+   ],
+   [
+    "Herbe",
+    "Terre",
+    "Pré"
+   ],
+   [
+    "Herbe",
+    "Vie",
+    "Mouton"
+   ],
+   [
+    "Mouton",
+    "Mouton",
+    "Troupeau"
+   ],
+   [
+    "Pré",
+    "Vie",
+    "Vache"
+   ],
+   [
+    "Herbe",
+    "Vache",
+    "Lait"
+   ],
+   [
+    "Mouton",
+    "Terre",
+    "Laine"
+   ],
+   [
+    "Laine",
+    "Laine",
+    "Pull"
+   ],
+   [
+    "Terre",
+    "Vie",
+    "Cheval"
+   ],
+   [
+    "Eau",
+    "Vie",
+    "Poisson"
+   ],
+   [
+    "Poisson",
+    "Terre",
+    "Grenouille"
+   ],
+   [
+    "Air",
+    "Vie",
+    "Oiseau"
+   ],
+   [
+    "Air",
+    "Oiseau",
+    "Aigle"
+   ],
+   [
+    "Oiseau",
+    "Poisson",
+    "Pingouin"
+   ],
+   [
+    "Herbe",
+    "Soleil",
+    "Savane"
+   ],
+   [
+    "Savane",
+    "Vie",
+    "Lion"
+   ],
+   [
+    "Cheval",
+    "Savane",
+    "Zèbre"
+   ],
+   [
+    "Herbe",
+    "Savane",
+    "Girafe"
+   ],
+   [
+    "Savane",
+    "Terre",
+    "Éléphant"
+   ],
+   [
+    "Soleil",
+    "Vie",
+    "Chat"
+   ],
+   [
+    "Chat",
+    "Terre",
+    "Chien"
+   ]
+  ]
+ },
+ {
+  "id": "evolution",
+  "nom": "Vie & Évolution",
+  "emoji": "🧬",
+  "base": [
+   "Eau",
+   "Terre",
+   "Énergie",
+   "Air",
+   "Feu",
+   "Temps"
+  ],
+  "elements": {
+   "Eau": "💧",
+   "Terre": "🌍",
+   "Énergie": "⚡",
+   "Air": "💨",
+   "Feu": "🔥",
+   "Temps": "⏳",
+   "Soupe primitive": "🍲",
+   "Cellule": "🦠",
+   "Organisme": "🧫",
+   "Poisson": "🐟",
+   "Amphibien": "🐸",
+   "Reptile": "🦎",
+   "Dinosaure": "🦖",
+   "Oiseau": "🐦",
+   "Météorite": "☄️",
+   "Fossile": "🦴",
+   "Pétrole": "🛢️",
+   "Mammifère": "🐀",
+   "Singe": "🐒",
+   "Humain": "🧑",
+   "Roche": "🪨",
+   "Outil": "🔨",
+   "Tribu": "👥",
+   "Village": "🏘️",
+   "Cuisson": "🍖",
+   "Parole": "🗣️",
+   "Idée": "💡",
+   "Invention": "⚙️",
+   "Écriture": "📜",
+   "Histoire": "📚",
+   "Algue": "🌿",
+   "Plante": "🌱",
+   "Forêt": "🌲"
+  },
+  "recettes": [
+   [
+    "Eau",
+    "Énergie",
+    "Soupe primitive"
+   ],
+   [
+    "Énergie",
+    "Soupe primitive",
+    "Cellule"
+   ],
+   [
+    "Cellule",
+    "Cellule",
+    "Organisme"
+   ],
+   [
+    "Eau",
+    "Organisme",
+    "Poisson"
+   ],
+   [
+    "Poisson",
+    "Terre",
+    "Amphibien"
+   ],
+   [
+    "Amphibien",
+    "Temps",
+    "Reptile"
+   ],
+   [
+    "Reptile",
+    "Temps",
+    "Dinosaure"
+   ],
+   [
+    "Air",
+    "Reptile",
+    "Oiseau"
+   ],
+   [
+    "Énergie",
+    "Terre",
+    "Météorite"
+   ],
+   [
+    "Dinosaure",
+    "Météorite",
+    "Fossile"
+   ],
+   [
+    "Fossile",
+    "Temps",
+    "Pétrole"
+   ],
+   [
+    "Météorite",
+    "Reptile",
+    "Mammifère"
+   ],
+   [
+    "Mammifère",
+    "Temps",
+    "Singe"
+   ],
+   [
+    "Singe",
+    "Temps",
+    "Humain"
+   ],
+   [
+    "Terre",
+    "Terre",
+    "Roche"
+   ],
+   [
+    "Humain",
+    "Roche",
+    "Outil"
+   ],
+   [
+    "Humain",
+    "Humain",
+    "Tribu"
+   ],
+   [
+    "Outil",
+    "Tribu",
+    "Village"
+   ],
+   [
+    "Feu",
+    "Humain",
+    "Cuisson"
+   ],
+   [
+    "Air",
+    "Humain",
+    "Parole"
+   ],
+   [
+    "Énergie",
+    "Humain",
+    "Idée"
+   ],
+   [
+    "Idée",
+    "Outil",
+    "Invention"
+   ],
+   [
+    "Idée",
+    "Parole",
+    "Écriture"
+   ],
+   [
+    "Écriture",
+    "Tribu",
+    "Histoire"
+   ],
+   [
+    "Cellule",
+    "Eau",
+    "Algue"
+   ],
+   [
+    "Algue",
+    "Terre",
+    "Plante"
+   ],
+   [
+    "Plante",
+    "Plante",
+    "Forêt"
+   ]
+  ]
+ },
+ {
+  "id": "ville",
+  "nom": "Ville & Civilisation",
+  "emoji": "🏙️",
+  "base": [
+   "Pierre",
+   "Bois",
+   "Eau",
+   "Métal",
+   "Sable",
+   "Feu"
+  ],
+  "elements": {
+   "Pierre": "🪨",
+   "Bois": "🪵",
+   "Eau": "💧",
+   "Métal": "⚙️",
+   "Sable": "🏜️",
+   "Feu": "🔥",
+   "Mur": "🧱",
+   "Maison": "🏠",
+   "Village": "🏘️",
+   "Ville": "🏙️",
+   "Verre": "🪟",
+   "Béton": "🏗️",
+   "Immeuble": "🏢",
+   "Gratte-ciel": "🌆",
+   "Pont": "🌉",
+   "Route": "🛣️",
+   "Voiture": "🚗",
+   "Embouteillage": "🚦",
+   "Locomotive": "🚂",
+   "Train": "🚆",
+   "Gare": "🚉",
+   "Église": "⛪",
+   "Château": "🏰",
+   "École": "🏫",
+   "Hôpital": "🏥",
+   "Marché": "🏪",
+   "Stade": "🏟️",
+   "Aéroport": "✈️",
+   "Puits": "🪣",
+   "Port": "⚓"
+  },
+  "recettes": [
+   [
+    "Pierre",
+    "Pierre",
+    "Mur"
+   ],
+   [
+    "Bois",
+    "Mur",
+    "Maison"
+   ],
+   [
+    "Maison",
+    "Maison",
+    "Village"
+   ],
+   [
+    "Village",
+    "Village",
+    "Ville"
+   ],
+   [
+    "Feu",
+    "Sable",
+    "Verre"
+   ],
+   [
+    "Pierre",
+    "Sable",
+    "Béton"
+   ],
+   [
+    "Béton",
+    "Béton",
+    "Immeuble"
+   ],
+   [
+    "Immeuble",
+    "Immeuble",
+    "Gratte-ciel"
+   ],
+   [
+    "Béton",
+    "Métal",
+    "Pont"
+   ],
+   [
+    "Béton",
+    "Pierre",
+    "Route"
+   ],
+   [
+    "Métal",
+    "Route",
+    "Voiture"
+   ],
+   [
+    "Voiture",
+    "Voiture",
+    "Embouteillage"
+   ],
+   [
+    "Feu",
+    "Métal",
+    "Locomotive"
+   ],
+   [
+    "Locomotive",
+    "Métal",
+    "Train"
+   ],
+   [
+    "Train",
+    "Ville",
+    "Gare"
+   ],
+   [
+    "Mur",
+    "Verre",
+    "Église"
+   ],
+   [
+    "Mur",
+    "Mur",
+    "Château"
+   ],
+   [
+    "Maison",
+    "Ville",
+    "École"
+   ],
+   [
+    "Eau",
+    "Immeuble",
+    "Hôpital"
+   ],
+   [
+    "Bois",
+    "Ville",
+    "Marché"
+   ],
+   [
+    "Béton",
+    "Ville",
+    "Stade"
+   ],
+   [
+    "Route",
+    "Ville",
+    "Aéroport"
+   ],
+   [
+    "Eau",
+    "Pierre",
+    "Puits"
+   ],
+   [
+    "Eau",
+    "Pont",
+    "Port"
+   ]
+  ]
+ },
+ {
+  "id": "techno",
+  "nom": "Inventions & Technologie",
+  "emoji": "🔌",
+  "base": [
+   "Métal",
+   "Verre",
+   "Énergie",
+   "Feu",
+   "Eau",
+   "Air",
+   "Pétrole"
+  ],
+  "elements": {
+   "Métal": "⚙️",
+   "Verre": "🪟",
+   "Énergie": "⚡",
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Air": "💨",
+   "Pétrole": "🛢️",
+   "Électricité": "🔌",
+   "Ampoule": "💡",
+   "Moteur": "🔧",
+   "Voiture": "🚗",
+   "Avion": "✈️",
+   "Fusée": "🚀",
+   "Lentille": "🔍",
+   "Télescope": "🔭",
+   "Microscope": "🔬",
+   "Caméra": "📷",
+   "Écran": "🖥️",
+   "Télévision": "📺",
+   "Puce": "💾",
+   "Ordinateur": "💻",
+   "Internet": "🌐",
+   "Robot": "🤖",
+   "Intelligence artificielle": "🧠",
+   "Smartphone": "📱",
+   "Onde": "📡",
+   "Wi-Fi": "📶",
+   "Réseau social": "💬",
+   "Antenne": "🗼",
+   "Panneau solaire": "🔋",
+   "Carburant": "⛽",
+   "Plastique": "♻️",
+   "Vapeur": "♨️",
+   "Turbine": "🌀"
+  },
+  "recettes": [
+   [
+    "Énergie",
+    "Métal",
+    "Électricité"
+   ],
+   [
+    "Électricité",
+    "Verre",
+    "Ampoule"
+   ],
+   [
+    "Électricité",
+    "Métal",
+    "Moteur"
+   ],
+   [
+    "Métal",
+    "Moteur",
+    "Voiture"
+   ],
+   [
+    "Air",
+    "Voiture",
+    "Avion"
+   ],
+   [
+    "Avion",
+    "Feu",
+    "Fusée"
+   ],
+   [
+    "Verre",
+    "Verre",
+    "Lentille"
+   ],
+   [
+    "Lentille",
+    "Lentille",
+    "Télescope"
+   ],
+   [
+    "Lentille",
+    "Métal",
+    "Microscope"
+   ],
+   [
+    "Électricité",
+    "Lentille",
+    "Caméra"
+   ],
+   [
+    "Ampoule",
+    "Verre",
+    "Écran"
+   ],
+   [
+    "Caméra",
+    "Écran",
+    "Télévision"
+   ],
+   [
+    "Métal",
+    "Verre",
+    "Puce"
+   ],
+   [
+    "Électricité",
+    "Puce",
+    "Ordinateur"
+   ],
+   [
+    "Ordinateur",
+    "Ordinateur",
+    "Internet"
+   ],
+   [
+    "Métal",
+    "Ordinateur",
+    "Robot"
+   ],
+   [
+    "Internet",
+    "Robot",
+    "Intelligence artificielle"
+   ],
+   [
+    "Puce",
+    "Écran",
+    "Smartphone"
+   ],
+   [
+    "Air",
+    "Électricité",
+    "Onde"
+   ],
+   [
+    "Onde",
+    "Puce",
+    "Wi-Fi"
+   ],
+   [
+    "Internet",
+    "Smartphone",
+    "Réseau social"
+   ],
+   [
+    "Métal",
+    "Onde",
+    "Antenne"
+   ],
+   [
+    "Énergie",
+    "Verre",
+    "Panneau solaire"
+   ],
+   [
+    "Énergie",
+    "Pétrole",
+    "Carburant"
+   ],
+   [
+    "Feu",
+    "Pétrole",
+    "Plastique"
+   ],
+   [
+    "Eau",
+    "Feu",
+    "Vapeur"
+   ],
+   [
+    "Métal",
+    "Vapeur",
+    "Turbine"
+   ]
+  ]
+ },
+ {
+  "id": "ninja",
+  "nom": "Ninja & Samouraïs",
+  "emoji": "🥷",
+  "base": [
+   "Fer",
+   "Feu",
+   "Eau",
+   "Bois",
+   "Riz",
+   "Poisson",
+   "Ombre"
+  ],
+  "elements": {
+   "Fer": "🔩",
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Bois": "🪵",
+   "Riz": "🍚",
+   "Poisson": "🐟",
+   "Ombre": "🌑",
+   "Lame": "🔪",
+   "Katana": "🗡️",
+   "Shuriken": "⭐",
+   "Ninja": "🥷",
+   "Armure": "🛡️",
+   "Samouraï": "⚔️",
+   "Sushi": "🍣",
+   "Onigiri": "🍙",
+   "Saké": "🍶",
+   "Thé": "🍵",
+   "Ramen": "🍜",
+   "Dojo": "🥋",
+   "Sensei": "👴",
+   "Torii": "⛩️",
+   "Cerisier": "🌸",
+   "Château": "🏯",
+   "Chakra": "🌀",
+   "Maître ninja": "👺",
+   "Koi": "🎏",
+   "Jardin zen": "🎋",
+   "Bushido": "📜"
+  },
+  "recettes": [
+   [
+    "Feu",
+    "Fer",
+    "Lame"
+   ],
+   [
+    "Eau",
+    "Lame",
+    "Katana"
+   ],
+   [
+    "Fer",
+    "Fer",
+    "Shuriken"
+   ],
+   [
+    "Ombre",
+    "Shuriken",
+    "Ninja"
+   ],
+   [
+    "Bois",
+    "Fer",
+    "Armure"
+   ],
+   [
+    "Armure",
+    "Katana",
+    "Samouraï"
+   ],
+   [
+    "Poisson",
+    "Riz",
+    "Sushi"
+   ],
+   [
+    "Feu",
+    "Riz",
+    "Onigiri"
+   ],
+   [
+    "Eau",
+    "Riz",
+    "Saké"
+   ],
+   [
+    "Eau",
+    "Feu",
+    "Thé"
+   ],
+   [
+    "Eau",
+    "Onigiri",
+    "Ramen"
+   ],
+   [
+    "Bois",
+    "Bois",
+    "Dojo"
+   ],
+   [
+    "Dojo",
+    "Samouraï",
+    "Sensei"
+   ],
+   [
+    "Bois",
+    "Feu",
+    "Torii"
+   ],
+   [
+    "Bois",
+    "Eau",
+    "Cerisier"
+   ],
+   [
+    "Dojo",
+    "Torii",
+    "Château"
+   ],
+   [
+    "Feu",
+    "Ombre",
+    "Chakra"
+   ],
+   [
+    "Chakra",
+    "Ninja",
+    "Maître ninja"
+   ],
+   [
+    "Eau",
+    "Poisson",
+    "Koi"
+   ],
+   [
+    "Cerisier",
+    "Koi",
+    "Jardin zen"
+   ],
+   [
+    "Cerisier",
+    "Samouraï",
+    "Bushido"
+   ]
+  ]
+ },
+ {
+  "id": "afrique",
+  "nom": "Saveurs d'Afrique",
+  "emoji": "🍲",
+  "base": [
+   "Riz",
+   "Poisson",
+   "Tomate",
+   "Oignon",
+   "Arachide",
+   "Huile",
+   "Banane plantain",
+   "Manioc",
+   "Hibiscus",
+   "Feu",
+   "Eau"
+  ],
+  "elements": {
+   "Riz": "🍚",
+   "Poisson": "🐟",
+   "Tomate": "🍅",
+   "Oignon": "🧅",
+   "Arachide": "🥜",
+   "Huile": "🫒",
+   "Banane plantain": "🍌",
+   "Manioc": "🌿",
+   "Hibiscus": "🌺",
+   "Feu": "🔥",
+   "Eau": "💧",
+   "Thiéboudienne": "🍛",
+   "Riz jollof": "🍲",
+   "Sauce tomate": "🥫",
+   "Pâte d'arachide": "🥣",
+   "Sauce d'arachide": "🫕",
+   "Mafé": "🥘",
+   "Alloco": "🍟",
+   "Attiéké": "🌾",
+   "Poisson braisé": "🍢",
+   "Attiéké-poisson": "🍽️",
+   "Bissap": "🧃",
+   "Arachide grillée": "🌰",
+   "Poisson frit": "🍤",
+   "Bouillon": "🍜",
+   "Foutou": "🍠",
+   "Yassa": "🥗",
+   "Riz au yassa": "🍱"
+  },
+  "recettes": [
+   [
+    "Poisson",
+    "Riz",
+    "Thiéboudienne"
+   ],
+   [
+    "Riz",
+    "Tomate",
+    "Riz jollof"
+   ],
+   [
+    "Oignon",
+    "Tomate",
+    "Sauce tomate"
+   ],
+   [
+    "Arachide",
+    "Eau",
+    "Pâte d'arachide"
+   ],
+   [
+    "Pâte d'arachide",
+    "Tomate",
+    "Sauce d'arachide"
+   ],
+   [
+    "Riz",
+    "Sauce d'arachide",
+    "Mafé"
+   ],
+   [
+    "Banane plantain",
+    "Huile",
+    "Alloco"
+   ],
+   [
+    "Eau",
+    "Manioc",
+    "Attiéké"
+   ],
+   [
+    "Feu",
+    "Poisson",
+    "Poisson braisé"
+   ],
+   [
+    "Attiéké",
+    "Poisson braisé",
+    "Attiéké-poisson"
+   ],
+   [
+    "Eau",
+    "Hibiscus",
+    "Bissap"
+   ],
+   [
+    "Arachide",
+    "Feu",
+    "Arachide grillée"
+   ],
+   [
+    "Huile",
+    "Poisson",
+    "Poisson frit"
+   ],
+   [
+    "Eau",
+    "Feu",
+    "Bouillon"
+   ],
+   [
+    "Banane plantain",
+    "Manioc",
+    "Foutou"
+   ],
+   [
+    "Oignon",
+    "Poisson",
+    "Yassa"
+   ],
+   [
+    "Riz",
+    "Yassa",
+    "Riz au yassa"
+   ]
+  ]
+ },
+ {
+  "id": "chimie",
+  "nom": "Science & Chimie",
+  "emoji": "🔬",
+  "base": [
+   "Hydrogène",
+   "Oxygène",
+   "Carbone",
+   "Sodium",
+   "Chlore",
+   "Azote",
+   "Fer",
+   "Énergie"
+  ],
+  "elements": {
+   "Hydrogène": "🎈",
+   "Oxygène": "🌬️",
+   "Carbone": "⚫",
+   "Sodium": "🔸",
+   "Chlore": "🟢",
+   "Azote": "🧊",
+   "Fer": "🔩",
+   "Énergie": "⚡",
+   "Eau": "💧",
+   "Sel": "🧂",
+   "Gaz carbonique": "💨",
+   "Ammoniac": "🧴",
+   "Méthane": "🔥",
+   "Acide chlorhydrique": "🧪",
+   "Rouille": "🟤",
+   "Eau salée": "🌊",
+   "Graphite": "✏️",
+   "Diamant": "💎",
+   "Eau gazeuse": "🥤",
+   "Ozone": "☁️",
+   "Fusion": "☀️",
+   "Hélium": "🎈"
+  },
+  "recettes": [
+   [
+    "Hydrogène",
+    "Oxygène",
+    "Eau"
+   ],
+   [
+    "Chlore",
+    "Sodium",
+    "Sel"
+   ],
+   [
+    "Carbone",
+    "Oxygène",
+    "Gaz carbonique"
+   ],
+   [
+    "Azote",
+    "Hydrogène",
+    "Ammoniac"
+   ],
+   [
+    "Carbone",
+    "Hydrogène",
+    "Méthane"
+   ],
+   [
+    "Chlore",
+    "Hydrogène",
+    "Acide chlorhydrique"
+   ],
+   [
+    "Fer",
+    "Oxygène",
+    "Rouille"
+   ],
+   [
+    "Eau",
+    "Sel",
+    "Eau salée"
+   ],
+   [
+    "Carbone",
+    "Carbone",
+    "Graphite"
+   ],
+   [
+    "Énergie",
+    "Graphite",
+    "Diamant"
+   ],
+   [
+    "Eau",
+    "Gaz carbonique",
+    "Eau gazeuse"
+   ],
+   [
+    "Oxygène",
+    "Oxygène",
+    "Ozone"
+   ],
+   [
+    "Énergie",
+    "Hydrogène",
+    "Fusion"
+   ],
+   [
+    "Fusion",
+    "Fusion",
+    "Hélium"
    ]
   ]
  }

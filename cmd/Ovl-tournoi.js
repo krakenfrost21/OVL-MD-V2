@@ -40,7 +40,7 @@ ovlcmd(
         `*${prefixe}rejoindre* · *${prefixe}participants* · *${prefixe}tournoi_info*\n*${prefixe}lancer* · *${prefixe}annuler_tournoi*\n` +
         `*${prefixe}tournoi_param* max|duree|format|questions <valeur>\n*${prefixe}tournoi_inscriptions* ouvrir|fermer\n` +
         `*${prefixe}tournoi_exclure* @joueur · *${prefixe}tournoi_pause* · *${prefixe}tournoi_reprendre*\n` +
-        `*${prefixe}tournoi_profil* · *${prefixe}tournoi_top* · *${prefixe}bataille* (thème secret)`
+        `*${prefixe}tournoi_profil* · *${prefixe}tournoi_top* · *${prefixe}bataille*\n*${prefixe}elements* (éléments disponibles) · *${prefixe}indice* (bataille, 3 par joueur)`
       );
     }
     let format = null;
@@ -180,6 +180,22 @@ ovlcmd(
   }
 );
 
+ovlcmd(
+  { nom_cmd: "elements", classe: CLASSE, react: "🧬", desc: "Voir les éléments utilisables dans la partie d'alchimie en cours" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, false)) return;
+    await dire(ovl, jid, coupe.texteElements(coupe.getEvent(jid)));
+  }
+);
+
+ovlcmd(
+  { nom_cmd: "indice", classe: CLASSE, react: "💡", desc: "Demander un indice pendant une bataille d'alchimie (3 par joueur)" },
+  async (jid, ovl, ctx) => {
+    if (!controle(ctx, false)) return;
+    await dire(ovl, jid, coupe.indice(coupe.getEvent(jid), ctx.auteur_Message));
+  }
+);
+
 // ───────────────────────────────────────────────────────────────────────────
 // Accès des membres : quand le bot est en mode privé, seules les commandes déclarées « publiques »
 // (même mécanisme que la commande Owner `setpublic_cmd`) sont utilisables par les membres du groupe.
@@ -187,18 +203,26 @@ ovlcmd(
 // L'enregistrement se fait UNE seule fois ; ensuite le propriétaire garde la main (`delpublic_cmd`,
 // `setprivate_cmd`) et ses choix ne sont jamais écrasés.
 // ───────────────────────────────────────────────────────────────────────────
-const COMMANDES_DU_JEU = [
-  "tournoi", "bataille", "rejoindre", "participants", "lancer", "annuler_tournoi", "tournoi_info",
-  "tournoi_param", "tournoi_inscriptions", "tournoi_exclure", "tournoi_pause", "tournoi_reprendre",
-  "tournoi_profil", "tournoi_top",
+const VERSIONS_COMMANDES = [
+  {
+    marqueur: "coupe_ovl_init",
+    commandes: [
+      "tournoi", "bataille", "rejoindre", "participants", "lancer", "annuler_tournoi", "tournoi_info",
+      "tournoi_param", "tournoi_inscriptions", "tournoi_exclure", "tournoi_pause", "tournoi_reprendre",
+      "tournoi_profil", "tournoi_top",
+    ],
+  },
+  { marqueur: "coupe_ovl_init_2", commandes: ["elements", "indice"] },
 ];
 async function ouvrirAuxMembres() {
-  if (await get_cmd("coupe_ovl_init", "init")) return;
-  for (const nom of COMMANDES_DU_JEU) {
-    if ((await get_cmd(nom, "public")) || (await get_cmd(nom, "private"))) continue;
-    await set_cmd(nom, "public");
+  for (const v of VERSIONS_COMMANDES) {
+    if (await get_cmd(v.marqueur, "init")) continue;
+    for (const nom of v.commandes) {
+      if ((await get_cmd(nom, "public")) || (await get_cmd(nom, "private"))) continue;
+      await set_cmd(nom, "public");
+    }
+    await set_cmd(v.marqueur, "init");
   }
-  await set_cmd("coupe_ovl_init", "init");
 }
 if (!global.__OVL_COUPE_PUBLIC) {
   global.__OVL_COUPE_PUBLIC = true;
